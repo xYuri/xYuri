@@ -20,7 +20,7 @@ Delivering complete commercial solutions independently while continuously explor
 
 
 
-## Core Competencies
+## Core Competencies (used in projects)
 
 **Programming Languages**  
 C, C++, C#, HLSL, Java, Kotlin, PHP, SQL, JSON, JavaScript, TypeScript, Lua, XML, XAML, HTML5, CSS3, Python, Dart, Shell Script (.sh), AutoIt, AHK, Amadeus  
