@@ -12,11 +12,7 @@ Axis is an all-in-one life companion that brings together Todos & Tasks, Health 
 
 
 
-
-
-<br/><br/>
-
-
+-----
 
 
 
@@ -38,11 +34,7 @@ Features include:
 
 
 
-
-
-<br/><br/>
-
-
+-----
 
 
 
@@ -56,11 +48,7 @@ Trusted by around 50k active users.
 
 
 
-
-
-<br/><br/>
-
-
+-----
 
 
 
@@ -74,11 +62,7 @@ Includes time management with organized listing by year, month, and day.
 
 
 
-
-
-<br/><br/>
-
-
+-----
 
 
 
@@ -96,11 +80,7 @@ Features include:
 
 
 
-
-
-<br/><br/>
-
-
+-----
 
 
 
@@ -119,11 +99,7 @@ Features include:
 
 
 
-
-
-<br/><br/>
-
-
+-----
 
 
 
@@ -141,10 +117,7 @@ Features include:
 
 
 
-
-
-<br/><br/>
-
+-----
 
 
 
@@ -163,10 +136,7 @@ Features include:
 
 
 
-
-<br/><br/>
-
-
+-----
 
 
 
