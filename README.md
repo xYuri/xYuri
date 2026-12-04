@@ -23,16 +23,16 @@ Delivering complete commercial solutions independently while continuously explor
 ## Core Competencies (used in projects)
 
 **Programming Languages**  
-C, C++, C#, HLSL, Java, Kotlin, PHP, SQL, JSON, JavaScript, TypeScript, Lua, XML, XAML, HTML5, CSS3, Python, Dart, Shell Script (.sh), AutoIt, AHK, Amadeus  
+C, C++, Assembly (ASM), C#, HLSL, Java, Kotlin, ProGuard, SQL, JSON, Lua, AutoIt, AHK, PHP, JavaScript, TypeScript, XML, XAML, YAML, TOML, Markdown, HTML, HTML5, CSS, CSS3, Python, Dart, SH, Amadeus.  
 
 **Frameworks & Platforms**  
-Android (SDK & NDK), Node.js, Spring Boot, Kotlin Multiplatform (KMP) Compose, React, WinUI, WPF, MAUI, Uno Platform, Flutter  
+Android (SDK & NDK), ASP.NET, Node.js, Spring Boot, Kotlin Multiplatform (KMP) Compose, React, WinUI, WPF, MAUI, Uno Platform, Flutter.  
 
 **Game Engines**  
-Unity, Unreal Engine 4  
+Unity, Unreal Engine 4.  
 
 **Tools & DevOps**  
-Git, RESTful APIs, Docker  
+RESTful APIs, MySQL, SQLite, Git, Docker, Fly.io, Oracle Cloud (OCI), Caddy.  
 
 
 
