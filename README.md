@@ -7,7 +7,7 @@
 
 ## Professional Summary
 
-Versatile software engineer since 2013 with years of hands-on experience as a solo freelancer and hobbyist, and owner of **HexWolf Labs**, formerly **xYLabs**.
+Versatile software engineer since 2013 with years of hands-on experience as a solo freelancer and hobbyist, and the founder of **HexWolf Labs**, formerly **xYLabs**.
 
 Proficient across the full development spectrum – from low-level systems and game engines to modern web, mobile, and desktop applications.
 
