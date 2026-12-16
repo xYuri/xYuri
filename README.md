@@ -1,7 +1,7 @@
 # Yuri A. Wolf
 
 **Email:** yuri@xwolf.dev  
-**Website:** [yuri.0xW.uk/](https://yuri.0xW.uk/) | [yuri.xwolf.dev/](https://yuri.xwolf.dev/) | [yuri.hexwolf.dev/](https://yuri.hexwolf.dev/)  
+**Website:** [yuri.0xW.uk](https://yuri.0xW.uk/) | [yuri.xwolf.dev](https://yuri.xwolf.dev/) | [yuri.hexwolf.dev](https://yuri.hexwolf.dev/)  
 
 ---
 
